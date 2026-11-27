@@ -76,5 +76,3 @@ volume `pgdata`, so it survives `docker compose down`. Use
    You should see one row per prediction made from the UI or the API.
 
 Stop everything with `docker compose down`.
-=======
->>>>>>> e0c0dc87231f32d990886af3e4fd26f7cbfac8bc
