@@ -1,0 +1,4 @@
+# The database URL is supplied at runtime by compose.yaml (env_file), not baked into the image.
+.env
+.venv/
+__pycache__/
