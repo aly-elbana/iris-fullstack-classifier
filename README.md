@@ -17,6 +17,7 @@
 - Configure the UI to call the API at `http://api:8000` from inside Compose; use the Compose service name, not `localhost`.
 - Start the full stack from the project root with `docker compose up --build`.
 - Verify the UI prediction, API docs at `http://localhost:8000/docs`, and inference records in PostgreSQL.
+<<<<<<< HEAD
 
 ## Project structure
 
@@ -75,3 +76,5 @@ volume `pgdata`, so it survives `docker compose down`. Use
    You should see one row per prediction made from the UI or the API.
 
 Stop everything with `docker compose down`.
+=======
+>>>>>>> e0c0dc87231f32d990886af3e4fd26f7cbfac8bc

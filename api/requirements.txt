@@ -1,6 +1,9 @@
 fastapi==0.115.6
 uvicorn[standard]==0.34.0
 psycopg[binary]==3.2.3
+<<<<<<< HEAD
 python-dotenv==1.0.1
+=======
+>>>>>>> e0c0dc87231f32d990886af3e4fd26f7cbfac8bc
 numpy==1.26.4
 scikit-learn==1.5.2
